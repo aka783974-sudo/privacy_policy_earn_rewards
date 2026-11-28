@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - Earn Rewards</title>
+  <style>
+    :root {
+      --bg-primary: #070b14;
+      --bg-card: #101829;
+      --bg-card-elevated: #162138;
+      --border-gold: rgba(245, 185, 66, 0.35);
+      --border-subtle: rgba(255, 255, 255, 0.1);
+      --gold-primary: #f5b942;
+      --gold-light: #ffd571;
+      --text-white: #f8fafc;
+      --text-muted: #94a3b8;
+      --rose-error: #f43f5e;
+      --emerald-success: #10b981;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-white);
+      line-height: 1.65;
+      padding: 20px 14px 48px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .header-card {
+      background: linear-gradient(135deg, var(--bg-card-elevated), var(--bg-card));
+      border: 1px solid var(--border-gold);
+      border-radius: 20px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(245, 185, 66, 0.15);
+      color: var(--gold-light);
+      border: 1px solid var(--border-gold);
+      border-radius: 999px;
+      padding: 4px 14px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--text-white);
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin-top: 18px;
+      text-align: left;
+    }
+
+    .meta-box {
+      background: rgba(7, 11, 20, 0.55);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 10px 14px;
+    }
+
+    .meta-label {
+      font-size: 11px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .meta-value {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--gold-light);
+      word-break: break-all;
+    }
+
+    .section-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      padding: 22px 20px;
+      margin-bottom: 16px;
+    }
+
+    .section-card.highlight-delete {
+      border-color: rgba(244, 63, 94, 0.45);
+      background: linear-gradient(135deg, rgba(244, 63, 94, 0.1), var(--bg-card));
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--gold-light);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .highlight-delete h2 {
+      color: #fb7185;
+    }
+
+    p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 10px 20px;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    strong {
+      color: var(--text-white);
+      font-weight: 600;
+    }
+
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      font-size: 13px;
+    }
+
+    .data-table th,
+    .data-table td {
+      border: 1px solid var(--border-subtle);
+      padding: 10px 12px;
+      text-align: left;
+    }
+
+    .data-table th {
+      background-color: var(--bg-card-elevated);
+      color: var(--gold-light);
+      font-weight: 700;
+    }
+
+    .data-table td {
+      color: var(--text-muted);
+    }
+
+    a {
+      color: var(--gold-light);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header-card">
+      <span class="badge">Google Play Policy Compliant</span>
+      <h1>Privacy Policy — Earn Rewards</h1>
+      <p class="subtitle">Transparent Data Handling, User Safety &amp; Account Deletion Policy</p>
+      <div class="meta-grid">
+        <div class="meta-box">
+          <div class="meta-label">Application Name</div>
+          <div class="meta-value">Earn Rewards</div>
+        </div>
+        <div class="meta-box">
+          <div class="meta-label">Package ID</div>
+          <div class="meta-value">com.aistudio.earnrewards.kw9zq</div>
+        </div>
+        <div class="meta-box">
+          <div class="meta-label">Effective / Updated Date</div>
+          <div class="meta-value">November 28, 2026</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-card">
+      <h2>1. Introduction &amp; Scope</h2>
+      <p>
+        Welcome to <strong>Earn Rewards</strong> ("we," "our," or "us"). This Privacy Policy explains how we collect, use, store, and protect your information when you use the <strong>Earn Rewards</strong> Android mobile application (Package ID: <strong>com.aistudio.earnrewards.kw9zq</strong>).
+      </p>
+      <p>
+        We are committed to protecting your privacy and complying with all applicable data protection regulations and the <strong>Google Play Developer Program Policies</strong> (including Google Play's Data Safety and User Data Deletion requirements).
+      </p>
+    </div>
+
+    <div class="section-card">
+      <h2>2. Information We Collect</h2>
+      <p>We collect only the minimum personal and application data required to authenticate your account, maintain your coin balance, prevent fraud, and process your reward redemptions:</p>
+      <ul>
+        <li><strong>Account &amp; Authentication Information:</strong> When you sign up or sign in using Google Sign-In or Email &amp; Password via Firebase Authentication, we collect your <strong>Display Name</strong>, <strong>Email Address</strong>, and a unique <strong>Firebase User ID (UID)</strong>.</li>
+        <li><strong>In-App Activity &amp; Reward Ledger Data:</strong> We store your virtual coin balance, 7-Day Daily Check-in streak and timestamps, daily Spin &amp; Win history, completed tasks, leaderboard score, referral code, and gift card / reward redemption requests in Google Cloud Firestore.</li>
+        <li><strong>Local App Preferences:</strong> Theme selection (Dark Mode / Light Mode) and cached session data are stored locally on your device using Android SharedPreferences and Room Database.</li>
+      </ul>
+
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Data Category</th>
+            <th>Data Type</th>
+            <th>Purpose</th>
+            <th>Shared with Third Parties?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Personal Info</td>
+            <td>Name, Email Address, User UID</td>
+            <td>Account creation, login authentication, fraud prevention, customer support</td>
+            <td>No (Processed solely via Google Firebase)</td>
+          </tr>
+          <tr>
+            <td>App Activity</td>
+            <td>Coin balance, spins, check-ins, referrals, redemptions</td>
+            <td>Core app functionality, reward fulfillment, leaderboard ranking</td>
+            <td>No</td>
+          </tr>
+          <tr>
+            <td>Device Preferences</td>
+            <td>Dark/Light theme toggle</td>
+            <td>App personalization on device</td>
+            <td>No (Stored locally on device)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section-card">
+      <h2>3. Permissions &amp; Zero-Sensitive Access</h2>
+      <p>
+        <strong>Earn Rewards</strong> follows strict least-privilege permission standards:
+      </p>
+      <ul>
+        <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Required to sync your coin balance, check-in streak, and authentication status with Firebase.</li>
+        <li><strong>No Invasive Permissions:</strong> We do <strong>NOT</strong> request access to your contacts, microphone, camera, precise GPS location, call logs, SMS, or broad external media storage (<code>READ_EXTERNAL_STORAGE</code> / <code>READ_MEDIA_IMAGES</code>).</li>
+      </ul>
+    </div>
+
+    <div class="section-card">
+      <h2>4. How We Use Your Information</h2>
+      <p>Your information is used strictly for the following legitimate purposes:</p>
+      <ul>
+        <li>To create and secure your user account across sessions and devices.</li>
+        <li>To credit and synchronize virtual coins earned from the 7-Day Daily Check-in, Spin &amp; Win wheel, quick earn tasks, and friend referrals.</li>
+        <li>To review, verify, and fulfill your digital gift card and reward redemption requests.</li>
+        <li>To enforce fair play, daily limits (such as the 20 spins/day limit and 24-hour check-in cycle), and anti-fraud protections against multi-accounting or self-referrals.</li>
+        <li>To respond to customer support inquiries.</li>
+      </ul>
+      <p><strong>We never sell, rent, or trade your personal data to advertisers, data brokers, or third parties.</strong></p>
+    </div>
+
+    <div class="section-card">
+      <h2>5. Third-Party Services &amp; SDKs</h2>
+      <p>
+        Earn Rewards uses trusted Google infrastructure to operate securely:
+      </p>
+      <ul>
+        <li><strong>Google Firebase Authentication &amp; Google Identity Services (Credential Manager):</strong> Used for secure Google Sign-In and Email/Password authentication.</li>
+        <li><strong>Google Cloud Firestore:</strong> Used for encrypted cloud database storage of user profiles, coin transactions, and redemption status.</li>
+      </ul>
+      <p>
+        You can review Google's Privacy Policy at:
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+      </p>
+    </div>
+
+    <div class="section-card highlight-delete">
+      <h2>6. Account &amp; Data Deletion Policy (Google Play Compliance)</h2>
+      <p>
+        In full compliance with the <strong>Google Play User Data &amp; Account Deletion Policy</strong>, you have complete control over your account and can permanently delete your account and all associated personal data at any time.
+      </p>
+      <p><strong>Option A — Instant In-App Account Deletion:</strong></p>
+      <ul>
+        <li>Open the <strong>Earn Rewards</strong> app and go to the <strong>Profile</strong> tab.</li>
+        <li>Scroll down and tap the red <strong>"Delete Account"</strong> card.</li>
+        <li>Confirm deletion in the dialog prompt (<em>"Are you sure? All your coins and data will be permanently deleted"</em>).</li>
+        <li>Your Cloud Firestore profile document, coin balance, transaction history, redemption records, local Room database records, and Firebase Authentication account are <strong>permanently purged immediately</strong>.</li>
+      </ul>
+      <p><strong>Option B — Web / Email Account Deletion Request (Without Opening the App):</strong></p>
+      <ul>
+        <li>If you have uninstalled the app and wish to request account and data deletion, send an email to <strong><a href="mailto:support@earnrewards.app?subject=Account%20Deletion%20Request%20-%20Earn%20Rewards">support@earnrewards.app</a></strong> or <strong><a href="mailto:aka783974@gmail.com?subject=Account%20Deletion%20Request%20-%20Earn%20Rewards">aka783974@gmail.com</a></strong> with your registered email address or User UID.</li>
+        <li>All associated account data will be permanently deleted within <strong>48 hours</strong> of your request.</li>
+      </ul>
+    </div>
+
+    <div class="section-card">
+      <h2>7. Data Security &amp; Retention</h2>
+      <p>
+        All communication between the Earn Rewards app and Firebase servers is encrypted in transit using HTTPS / TLS. Cloud Firestore security rules ensure that users can only read and modify their own authorized account data.
+      </p>
+      <p>
+        We retain your account data only for as long as your account remains active. When you delete your account in-app or request deletion via email, your personal data is permanently erased and cannot be recovered.
+      </p>
+    </div>
+
+    <div class="section-card">
+      <h2>8. Virtual Coins &amp; Rewards Disclaimer</h2>
+      <p>
+        Virtual "Coins" accumulated inside Earn Rewards are in-app loyalty points with no real-world fiat currency value, cannot be purchased with real money, and do not constitute gambling or financial instruments. Coins may only be redeemed inside the app for eligible digital rewards subject to anti-fraud verification.
+      </p>
+    </div>
+
+    <div class="section-card">
+      <h2>9. Children's Privacy</h2>
+      <p>
+        Earn Rewards is intended for general audiences aged 13 and older. We do not knowingly collect personal information from children under the age of 13. If we become aware that a child under 13 has provided personal data, we will immediately delete the account and all associated records.
+      </p>
+    </div>
+
+    <div class="section-card">
+      <h2>10. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy periodically to reflect new features, regulatory requirements, or Google Play policy updates. Any changes will be posted on this page with an updated effective date.
+      </p>
+    </div>
+
+    <div class="section-card">
+      <h2>11. Contact Us</h2>
+      <p>
+        If you have any questions, concerns, or data deletion requests regarding this Privacy Policy or the <strong>Earn Rewards</strong> app, please contact us:
+      </p>
+      <ul>
+        <li><strong>App Name:</strong> Earn Rewards</li>
+        <li><strong>Developer / Publisher:</strong> akshu</li>
+        <li><strong>Support Email:</strong> <a href="mailto:support@earnrewards.app">support@earnrewards.app</a></li>
+        <li><strong>Developer Contact Email:</strong> <a href="mailto:aka783974@gmail.com">aka783974@gmail.com</a></li>
+      </ul>
+    </div>
+
+    <div class="footer">
+      &copy; 2026 Earn Rewards. All rights reserved.
+    </div>
+  </div>
+</body>
+</html>
